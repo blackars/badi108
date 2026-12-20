@@ -1,7 +1,7 @@
 {
   "meta": {
     "count": 11,
-    "synced_at": "2026-12-20T16:49:33.582Z"
+    "synced_at": "2026-12-20T20:27:13.770Z"
   },
   "objects": [
     {
@@ -5578,9 +5578,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-11-10T16:24:28",
+      "deleted_at": "2026-12-20T19:32:24",
       "depth_measure": "0.00",
-      "description": "                Departamento sin muebles en renta en residencial estilo Resort con amenidades premium\nDisfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nEl departamento cuenta con:• 2 recámaras.  • 2 baños completos.  • Sala y comedor.  • Cocina integral.  • Área de lavandería.  • Terraza.  • 1 cajón de estacionamiento.\nComo residente tendrás acceso a más de 20 amenidades entre ellas albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad, todo en un entorno administrado por Krystal Grand.\nIdeal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.\nCondiciones de arrendamiento:\nContrato con póliza jurídica 50% Arrendador y 50%  Arrendatario Mantenimiento incluido en la rentaSe requiere 1 mes de deposito en garantía\n\n                \n\n            \r\n\r\n            ",
+      "description": "                                Departamento sin muebles en renta en residencial estilo Resort con amenidades premium\nDisfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nEl departamento cuenta con:• 2 recámaras.  • 2 baños completos.  • Sala y comedor.  • Cocina integral.  • Área de lavandería.  • Terraza.  • 1 cajón de estacionamiento.\nComo residente tendrás acceso a más de 20 amenidades entre ellas albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad, todo en un entorno administrado por Krystal Grand.\nIdeal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.\nCondiciones de arrendamiento:\nContrato con póliza jurídica 50% Arrendador y 50%  Arrendatario Mantenimiento incluido en la rentaSe requiere 1 mes de deposito en garantía\n\n                \n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -5632,7 +5632,7 @@
       "iptu_type": "No informado",
       "is_booking_active": true,
       "is_denounced": false,
-      "is_starred_on_web": false,
+      "is_starred_on_web": true,
       "lead_receiver_user": {
         "cellphone": "4151457780",
         "email": "d.allendebienesraices@gmail.com",
@@ -5670,7 +5670,7 @@
               "currency": "MXN",
               "is_promotional": false,
               "period": 0,
-              "price": 16000
+              "price": 15500
             }
           ]
         }
@@ -5905,12 +5905,12 @@
       },
       "property_condition": "Excelente",
       "public_url": "https://ficha.info/p/e43D8dFyuCmcZa",
-      "publication_title": "Renta Departamento  sin muebles en Residencial premium con amenidades Resort",
+      "publication_title": "Departamento en RENTA  sin muebles con amenidades Resort",
       "quality_level": null,
       "real_address": "HIDALGO 2 Departamento C",
       "reference_code": "BAP13559646",
       "rent_price_m2": null,
-      "rich_description": "                <div>Departamento sin muebles en renta en residencial estilo Resort con amenidades premium<div><br></div><div>Disfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo <span style=\"font-weight: bold;\">8 minutos del Centro Histórico de San Miguel de Allende.</span></div><div><br></div><div>El departamento cuenta con:</div><div>• 2 recámaras.  </div><div>• 2 baños completos.  </div><div>• Sala y comedor.  </div><div>• Cocina integral.  </div><div>• Área de lavandería.  </div><div>• Terraza.  </div><div>• 1 cajón de estacionamiento.</div><div><br></div><div>Como residente <span style=\"font-weight: bold;\">tendrás acceso a más de 20 amenidades</span>&nbsp;entre ellas <span style=\"font-weight: bold;\">albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad</span>, todo en un entorno administrado por Krystal Grand.</div><div><br></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\">I</span><span style=\"font-size: 14px;\">deal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline;\"><span style=\"font-size: 14px; font-weight: bold;\">Condiciones de arrendamiento:</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div>Contrato con póliza jurídica 50% Arrendador y 50%  Arrendatario <div>Mantenimiento incluido en la renta</div><div>Se requiere 1 mes de deposito en garantía</div><div><br></div></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><br></span></div></div><span style=\"font-size: 14px;\">                </span><br><br>            \r\n\r\n            ",
+      "rich_description": "                                <div><span style=\"font-weight: bold;\">Departamento sin muebles en renta en residencial estilo Resort con amenidades premium</span><div><br></div><div>Disfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo <span style=\"font-weight: bold;\">8 minutos del Centro Histórico de San Miguel de Allende.</span></div><div><br></div><div><span style=\"font-weight: bold;\">El departamento cuenta con:</span></div><div><span style=\"font-weight: bold;\">• 2 recámaras.  </span></div><div><span style=\"font-weight: bold;\">• 2 baños completos.  </span></div><div><span style=\"font-weight: bold;\">• Sala y comedor.  </span></div><div><span style=\"font-weight: bold;\">• Cocina integral.  </span></div><div><span style=\"font-weight: bold;\">• Área de lavandería.  </span></div><div><span style=\"font-weight: bold;\">• Terraza.  </span></div><div><span style=\"font-weight: bold;\">• 1 cajón de estacionamiento.</span></div><div><br></div><div>Como residente <span style=\"font-weight: bold;\">tendrás acceso a más de 20 amenidades</span>&nbsp;entre ellas <span style=\"font-weight: bold;\">albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad</span>, todo en un entorno administrado por Krystal Grand.</div><div><br></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\">I</span><span style=\"font-size: 14px;\">deal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline;\"><span style=\"font-size: 14px; font-weight: bold;\">Condiciones de arrendamiento:</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div>Contrato con póliza jurídica 50% Arrendador y 50%  Arrendatario <div>Mantenimiento incluido en la renta</div><div>Se requiere 1 mes de deposito en garantía</div><div><br></div></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><br></span></div></div><span style=\"font-size: 14px;\">                </span><br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 0,
       "sale_price_m2": null,

@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_count": 18,
-    "synced_at": "2026-12-27T19:25:56.095Z",
+    "synced_at": "2026-12-27T23:29:19.547Z",
     "lang": "es_ar"
   },
   "objects": [
@@ -5640,9 +5640,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-19T19:05:55",
+      "deleted_at": "2026-12-27T20:56:52",
       "depth_measure": "0.00",
-      "description": "DEPARTAMENTO EN RENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE\nPRECIO REDUCIDO POR TIEMPO LIMITADO\nAntes: $23,000 MXNAhora: $21,000 MXN mensuales\nLa renta incluye mantenimiento. Los servicios se pagan por separado.\nDepartamento sin muebles, ubicado en planta baja con acceso directo a los jardines centrales y a pocos pasos de la alberca climatizada, dentro de uno de los desarrollos con mayor plusvalía de San Miguel de Allende.\nCARACTERÍSTICAS DEL DEPARTAMENTO\n• 124 m² de construcción.• 3 recámaras.• 2 baños completos.• Sala y comedor con excelente iluminación natural.• Cocina integral equipada con estufa y cubierta de granito con doble barra desayunadora.• Terraza privada con acceso directo a los jardines.• Terraza con vista a los atardeceres.• Cuarto de lavado.• 2 cajones de estacionamiento.\nAMENIDADES\n• Albercas climatizadas.• Jacuzzis.• Spa.• Gimnasio.• Restaurante Hacienda El Mortero.• Sunset Bar.• Casa Club.• Canchas de tenis y pádel.• Salón de eventos.• Senderos y amplias áreas verdes.• Seguridad y acceso controlado las 24 horas.\nLa Serena Residencial cuenta con administración hotelera de Krystal Grand, ofreciendo un entorno seguro, servicios de primer nivel y un estilo de vida tipo resort.\nUbicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nCONDICIONES DE ARRENDAMIENTO\n• Renta mensual: $21,000 MXN.• Incluye mantenimiento.• Los servicios se pagan por separado.• Contrato mínimo de 12 meses.• Se requiere póliza jurídica 50 y 50\nAgenda tu visita y aprovecha esta oportunidad de vivir en uno de los desarrollos residenciales más exclusivos de San Miguel de Allende.",
+      "description": "                DEPARTAMENTO EN RENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE\nAhora: $21,000 MXN mensuales\nLa renta incluye mantenimiento. Los servicios se pagan por separado.\nDepartamento sin muebles, ubicado en planta baja con acceso directo a los jardines centrales y a pocos pasos de la alberca climatizada, dentro de uno de los desarrollos con mayor plusvalía de San Miguel de Allende.\nCARACTERÍSTICAS DEL DEPARTAMENTO\n• 124 m² de construcción.• 3 recámaras.• 2 baños completos.• Sala y comedor con excelente iluminación natural.• Cocina integral equipada con estufa y cubierta de granito con doble barra desayunadora.• Terraza privada con acceso directo a los jardines.• Terraza con vista a los atardeceres.• Cuarto de lavado.• 2 cajones de estacionamiento.\nAMENIDADES\n• Albercas climatizadas.• Jacuzzis.• Spa.• Gimnasio.• Restaurante Hacienda El Mortero.• Sunset Bar.• Casa Club.• Canchas de tenis y pádel.• Salón de eventos.• Senderos y amplias áreas verdes.• Seguridad y acceso controlado las 24 horas.\nLa Serena Residencial cuenta con administración hotelera de Krystal Grand, ofreciendo un entorno seguro, servicios de primer nivel y un estilo de vida tipo resort.\nUbicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nCONDICIONES DE ARRENDAMIENTO\n• Renta mensual: $21,000 MXN.• Incluye mantenimiento.• Los servicios se pagan por separado.• Contrato mínimo de 12 meses.• Se requiere póliza jurídica 50 y 50\nAgenda tu visita y aprovecha esta oportunidad de vivir en uno de los desarrollos residenciales más exclusivos de San Miguel de Allende.\r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -5695,7 +5695,7 @@
             "work_email": ""
           }
         ],
-        "transaction_requirements": "\nContrato de arrendamiento por 12 meses.\nRenta mensual: $22,000 MXN, con mantenimiento incluido.\nServicios se pagan a parte.\nSe requiere póliza jurídica, (se cubre 50% por el propietario y 50% por el inquilino.)\nSe solicita un mes de depósito en garantía."
+        "transaction_requirements": "\nContrato de arrendamiento por 12 meses.\nRenta mensual: $21,000 MXN, con mantenimiento incluido.\nServicios se pagan a parte.\nSe requiere póliza jurídica, (se cubre 50% por el propietario y 50% por el inquilino.)\nSe solicita un mes de depósito en garantía."
       },
       "iptu": 0,
       "iptu_type": "No informado",
@@ -5751,9 +5751,19 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/9487055_55990891033183562104370272681731895761742878112616914581840656637032629143245.jpg",
+          "image": "https://static.tokkobroker.com/pictures/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
+          "order": 14,
+          "original": "https://static.tokkobroker.com/original_pictures/9487055_1104123613816250840136859743865622034978047182813713493220144796530543.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/9487055_55990891033183562104370272681731895761742878112616914581840656637032629143245.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
           "order": 0,
           "original": "https://static.tokkobroker.com/original_pictures/9487055_5599089103318356210437027268173189576174287811261691458184065663703262.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/9487055_55990891033183562104370272681731895761742878112616914581840656637032629143245_og.jpg",
@@ -5891,16 +5901,6 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/9487055_1104123613816250840136859743865622034978047182813713493220144796530543.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/9487055_110412361381625084013685974386562203497804718281371349322014479653054331446510_th.jpg"
-        },
-        {
-          "description": null,
           "image": "https://static.tokkobroker.com/pictures/9487055_61624909857140958401030897980415452099652665598934834279918329632712872655856.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
@@ -5979,7 +5979,7 @@
       "real_address": "Renta Departamento de 3 recámaras en planta baja, terraza y cerca de la alberca",
       "reference_code": "BAP9487055",
       "rent_price_m2": null,
-      "rich_description": "<div><span style=\"font-weight: bold;\">DEPARTAMENTO EN RENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE</span></div><div><br></div><div><span style=\"font-weight: bold;\">PRECIO REDUCIDO POR TIEMPO LIMITADO</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold;\">Antes: $23,000 MXN</span></div><div><span style=\"font-weight: bold;\">Ahora: $21,000 MXN mensuales</span></div><div><br></div><div>La renta incluye mantenimiento. Los servicios se pagan por separado.</div><div><br></div><div>Departamento sin muebles, ubicado en planta baja con acceso directo a los jardines centrales y a pocos pasos de la alberca climatizada, dentro de uno de los desarrollos con mayor plusvalía de San Miguel de Allende.</div><div><br></div><div><span style=\"font-weight: bold;\">CARACTERÍSTICAS DEL DEPARTAMENTO</span></div><div><br></div><div>• 124 m² de construcción.</div><div>• 3 recámaras.</div><div>• 2 baños completos.</div><div>• Sala y comedor con excelente iluminación natural.</div><div>• Cocina integral equipada con estufa y cubierta de granito con doble barra desayunadora.</div><div>• Terraza privada con acceso directo a los jardines.</div><div>• Terraza con vista a los atardeceres.</div><div>• Cuarto de lavado.</div><div>• 2 cajones de estacionamiento.</div><div><br></div><div><span style=\"font-weight: bold;\">AMENIDADES</span></div><div><br></div><div>• Albercas climatizadas.</div><div>• Jacuzzis.</div><div>• Spa.</div><div>• Gimnasio.</div><div>• Restaurante Hacienda El Mortero.</div><div>• Sunset Bar.</div><div>• Casa Club.</div><div>• Canchas de tenis y pádel.</div><div>• Salón de eventos.</div><div>• Senderos y amplias áreas verdes.</div><div>• Seguridad y acceso controlado las 24 horas.</div><div><br></div><div>La Serena Residencial cuenta con administración hotelera de Krystal Grand, ofreciendo un entorno seguro, servicios de primer nivel y un estilo de vida tipo resort.</div><div><br></div><div>Ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.</div><div><br></div><div><span style=\"font-weight: bold;\">CONDICIONES DE ARRENDAMIENTO</span></div><div><br></div><div><span style=\"font-weight: bold;\">• Renta mensual: $21,000 MXN.</span></div><div>• Incluye mantenimiento.</div><div>• Los servicios se pagan por separado.</div><div>• Contrato mínimo de 12 meses.</div><div>• Se requiere póliza jurídica 50 y 50</div><div><br></div><div>Agenda tu visita y aprovecha esta oportunidad de vivir en uno de los desarrollos residenciales más exclusivos de San Miguel de Allende.</div>",
+      "rich_description": "                <div><span style=\"font-weight: bold;\">DEPARTAMENTO EN RENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE</span></div><div><br></div><div><span style=\"font-weight: bold;\">Ahora: $21,000 MXN mensuales</span></div><div><br></div><div>La renta incluye mantenimiento. Los servicios se pagan por separado.</div><div><br></div><div>Departamento sin muebles, ubicado en planta baja con acceso directo a los jardines centrales y a pocos pasos de la alberca climatizada, dentro de uno de los desarrollos con mayor plusvalía de San Miguel de Allende.</div><div><br></div><div><span style=\"font-weight: bold;\">CARACTERÍSTICAS DEL DEPARTAMENTO</span></div><div><br></div><div>• 124 m² de construcción.</div><div>• 3 recámaras.</div><div>• 2 baños completos.</div><div>• Sala y comedor con excelente iluminación natural.</div><div>• Cocina integral equipada con estufa y cubierta de granito con doble barra desayunadora.</div><div>• Terraza privada con acceso directo a los jardines.</div><div>• Terraza con vista a los atardeceres.</div><div>• Cuarto de lavado.</div><div>• 2 cajones de estacionamiento.</div><div><br></div><div><span style=\"font-weight: bold;\">AMENIDADES</span></div><div><br></div><div>• Albercas climatizadas.</div><div>• Jacuzzis.</div><div>• Spa.</div><div>• Gimnasio.</div><div>• Restaurante Hacienda El Mortero.</div><div>• Sunset Bar.</div><div>• Casa Club.</div><div>• Canchas de tenis y pádel.</div><div>• Salón de eventos.</div><div>• Senderos y amplias áreas verdes.</div><div>• Seguridad y acceso controlado las 24 horas.</div><div><br></div><div>La Serena Residencial cuenta con administración hotelera de Krystal Grand, ofreciendo un entorno seguro, servicios de primer nivel y un estilo de vida tipo resort.</div><div><br></div><div>Ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.</div><div><br></div><div><span style=\"font-weight: bold;\">CONDICIONES DE ARRENDAMIENTO</span></div><div><br></div><div><span style=\"font-weight: bold;\">• Renta mensual: $21,000 MXN.</span></div><div>• Incluye mantenimiento.</div><div>• Los servicios se pagan por separado.</div><div>• Contrato mínimo de 12 meses.</div><div>• Se requiere póliza jurídica 50 y 50</div><div><br></div><div>Agenda tu visita y aprovecha esta oportunidad de vivir en uno de los desarrollos residenciales más exclusivos de San Miguel de Allende.</div>\r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 6,
       "sale_price_m2": null,
@@ -6088,7 +6088,7 @@
       "total_area": "0.00",
       "total_suites": 0,
       "total_surface": "124.00",
-      "transaction_requirements": "\nContrato de arrendamiento por 12 meses.\nRenta mensual: $22,000 MXN, con mantenimiento incluido.\nServicios se pagan a parte.\nSe requiere póliza jurídica, (se cubre 50% por el propietario y 50% por el inquilino.)\nSe solicita un mes de depósito en garantía.",
+      "transaction_requirements": "\nContrato de arrendamiento por 12 meses.\nRenta mensual: $21,000 MXN, con mantenimiento incluido.\nServicios se pagan a parte.\nSe requiere póliza jurídica, (se cubre 50% por el propietario y 50% por el inquilino.)\nSe solicita un mes de depósito en garantía.",
       "tv_rooms": 1,
       "type": {
         "code": "AP",
@@ -9688,9 +9688,9 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-12-20T19:32:24",
+      "deleted_at": "2026-12-27T21:15:27",
       "depth_measure": "0.00",
-      "description": "                                Departamento sin muebles en renta en residencial estilo Resort con amenidades premium\nDisfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nEl departamento cuenta con:• 2 recámaras.  • 2 baños completos.  • Sala y comedor.  • Cocina integral.  • Área de lavandería.  • Terraza.  • 1 cajón de estacionamiento.\nComo residente tendrás acceso a más de 20 amenidades entre ellas albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad, todo en un entorno administrado por Krystal Grand.\nIdeal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.\nCondiciones de arrendamiento:\nContrato con póliza jurídica 50% Arrendador y 50%  Arrendatario Mantenimiento incluido en la rentaSe requiere 1 mes de deposito en garantía\n\n                \n\n            \n\n            \r\n\r\n            ",
+      "description": "                                                Departamento sin muebles en renta en residencial estilo Resort con amenidades premium\nDisfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo 8 minutos del Centro Histórico de San Miguel de Allende.\nEl departamento cuenta con:• 2 recámaras.  • 2 baños completos.  • Sala y comedor.  • Cocina integral.  • Área de lavandería.  • Terraza.  • 1 cajón de estacionamiento.\nComo residente tendrás acceso a más de 20 amenidades entre ellas albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad, todo en un entorno administrado por Krystal Grand.\nIdeal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.\nCondiciones de arrendamiento:\nContrato con póliza jurídica 50% Arrendador y 50%  Arrendatario Mantenimiento incluido en la rentaSe requiere 1 mes de deposito en garantía\n\n                \n\n            \n\n            \n\n            \r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 0,
@@ -9786,19 +9786,19 @@
         }
       ],
       "orientation": null,
-      "parking_lot_amount": 0,
+      "parking_lot_amount": 1,
       "parking_lot_condition": null,
       "parking_lot_type": null,
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_70971986287397788942055156771212047969938757029937303894562762832242732615740.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_58364005799388162112771545551686428792491753979089230298406109639169466962952.jpg",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 17,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_709719862873977889420551567712120479699387570299373038945627628322427.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_70971986287397788942055156771212047969938757029937303894562762832242732615740_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_70971986287397788942055156771212047969938757029937303894562762832242732615740_th.jpg"
+          "order": 4,
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_583640057993881621127715455516864287924917539790892302984061096391694.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_58364005799388162112771545551686428792491753979089230298406109639169466962952_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_58364005799388162112771545551686428792491753979089230298406109639169466962952_th.jpg"
         },
         {
           "description": null,
@@ -9822,60 +9822,30 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_88313440919826903865128732617514101186381956891680669747804979716805602497363.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_18741394569564006235691146200897924522297032906577032258062132102299781049275.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 2,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_883134409198269038651287326175141011863819568916806697478049797168056.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_88313440919826903865128732617514101186381956891680669747804979716805602497363_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_88313440919826903865128732617514101186381956891680669747804979716805602497363_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_187413945695640062356911462008979245222970329065770322580621321022997.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_18741394569564006235691146200897924522297032906577032258062132102299781049275_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_18741394569564006235691146200897924522297032906577032258062132102299781049275_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_10777403836839329932199459859732517950928011452243691500862786232151906097729.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_30056487606987651699131792045178714605706431190628851199312710401037131522207.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 3,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_107774038368393299321994598597325179509280114522436915008627862321519.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_10777403836839329932199459859732517950928011452243691500862786232151906097729_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_10777403836839329932199459859732517950928011452243691500862786232151906097729_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_83653809872896953884595740971118196970011701788839921758471802090326030578251.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 4,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_836538098728969538845957409711181969700117017888399217584718020903260.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_83653809872896953884595740971118196970011701788839921758471802090326030578251_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_83653809872896953884595740971118196970011701788839921758471802090326030578251_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_69663756037992811338269195547540598393506118386213088155354485136876792753823.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 5,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_696637560379928113382691955475405983935061183862130881553544851368767.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_69663756037992811338269195547540598393506118386213088155354485136876792753823_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_69663756037992811338269195547540598393506118386213088155354485136876792753823_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_40922787272468047597859902915242049166163404380399178878676548718175489969610.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_409227872724680475978599029152420491661634043803991788786765487181754.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_40922787272468047597859902915242049166163404380399178878676548718175489969610_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_40922787272468047597859902915242049166163404380399178878676548718175489969610_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_300564876069876516991317920451787146057064311906288511993127104010371.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_30056487606987651699131792045178714605706431190628851199312710401037131522207_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_30056487606987651699131792045178714605706431190628851199312710401037131522207_th.jpg"
         },
         {
           "description": null,
           "image": "https://static.tokkobroker.com/pictures/13559646_4125133633942636333984549044058775011228497652089819697529325552406546871202.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 7,
+          "order": 5,
           "original": "https://static.tokkobroker.com/original_pictures/13559646_412513363394263633398454904405877501122849765208981969752932555240654.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_4125133633942636333984549044058775011228497652089819697529325552406546871202_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/13559646_4125133633942636333984549044058775011228497652089819697529325552406546871202_thu.jpg"
@@ -9885,7 +9855,7 @@
           "image": "https://static.tokkobroker.com/pictures/13559646_58307194260230102435092698641270978073711377507014377608238904113924091746044.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 8,
+          "order": 6,
           "original": "https://static.tokkobroker.com/original_pictures/13559646_583071942602301024350926986412709780737113775070143776082389041139240.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_58307194260230102435092698641270978073711377507014377608238904113924091746044_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/13559646_58307194260230102435092698641270978073711377507014377608238904113924091746044_th.jpg"
@@ -9895,110 +9865,110 @@
           "image": "https://static.tokkobroker.com/pictures/13559646_15554417524531948164922913392327617337498905855905973205664312441097207655318.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 9,
+          "order": 7,
           "original": "https://static.tokkobroker.com/original_pictures/13559646_155544175245319481649229133923276173374989058559059732056643124410972.jpg",
           "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_15554417524531948164922913392327617337498905855905973205664312441097207655318_og.jpg",
           "thumb": "https://static.tokkobroker.com/thumbs/13559646_15554417524531948164922913392327617337498905855905973205664312441097207655318_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_100173644014562353162214579419237830978582873118742626125625285482171290136722.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_17804860594737844898023175792433820035537777145696188109438331624115366102977.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 8,
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_178048605947378448980231757924338200355377771456961881094383316241153.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_17804860594737844898023175792433820035537777145696188109438331624115366102977_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_17804860594737844898023175792433820035537777145696188109438331624115366102977_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/13559646_24014702660297759141896598374617574461431564610181317688844051239400383189431.jpg",
+          "is_blueprint": false,
+          "is_front_cover": false,
+          "order": 9,
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_240147026602977591418965983746175744614315646101813176888440512394003.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_24014702660297759141896598374617574461431564610181317688844051239400383189431_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_24014702660297759141896598374617574461431564610181317688844051239400383189431_th.jpg"
+        },
+        {
+          "description": null,
+          "image": "https://static.tokkobroker.com/pictures/13559646_1068705847385333962085324293795164150703688109693896848087356250088048032875.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 10,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_100173644014562353162214579419237830978582873118742626125625285482171.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_100173644014562353162214579419237830978582873118742626125625285482171290136722_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_100173644014562353162214579419237830978582873118742626125625285482171290136722_t.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_106870584738533396208532429379516415070368810969389684808735625008804.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_1068705847385333962085324293795164150703688109693896848087356250088048032875_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_1068705847385333962085324293795164150703688109693896848087356250088048032875_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_43079576061241909958812874381861375349363016231637572726153484033266135593638.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_61580191137001306541091030453083752125617056532043767032529137234653212998751.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 11,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_430795760612419099588128743818613753493630162316375727261534840332661.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_43079576061241909958812874381861375349363016231637572726153484033266135593638_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_43079576061241909958812874381861375349363016231637572726153484033266135593638_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_615801911370013065410910304530837521256170565320437670325291372346532.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_61580191137001306541091030453083752125617056532043767032529137234653212998751_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_61580191137001306541091030453083752125617056532043767032529137234653212998751_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_87988449875820539129222965524517420777894857618504854913739170070585822504662.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_21268574859829560942462776061056616088825060680780008380551666423239441699228.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 12,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_879884498758205391292229655245174207778948576185048549137391700705858.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_87988449875820539129222965524517420777894857618504854913739170070585822504662_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_87988449875820539129222965524517420777894857618504854913739170070585822504662_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_212685748598295609424627760610566160888250606807800083805516664232394.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_21268574859829560942462776061056616088825060680780008380551666423239441699228_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_21268574859829560942462776061056616088825060680780008380551666423239441699228_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_63174469398617497206010671054670241387137720652047280547338236433130412368983.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_24443350229860866874855946579890737898238245648035435024301650075751160686615.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 13,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_631744693986174972060106710546702413871377206520472805473382364331304.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_63174469398617497206010671054670241387137720652047280547338236433130412368983_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_63174469398617497206010671054670241387137720652047280547338236433130412368983_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_244433502298608668748559465798907378982382456480354350243016500757511.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_24443350229860866874855946579890737898238245648035435024301650075751160686615_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_24443350229860866874855946579890737898238245648035435024301650075751160686615_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_69891757297565731201889886585996565874695944051736204126446758491671110978099.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_12578182834698347516543086070741721284107221027801293248424539581344629697299.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 14,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_698917572975657312018898865859965658746959440517362041264467584916711.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_69891757297565731201889886585996565874695944051736204126446758491671110978099_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_69891757297565731201889886585996565874695944051736204126446758491671110978099_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_125781828346983475165430860707417212841072210278012932484245395813446.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_12578182834698347516543086070741721284107221027801293248424539581344629697299_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_12578182834698347516543086070741721284107221027801293248424539581344629697299_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_65150859689960379153452390046856580065813329965276760958829833279173325820445.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_13926976000259396227710398357278131157481829077294920987536792410891527211202.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 15,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_651508596899603791534523900468565800658133299652767609588298332791733.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_65150859689960379153452390046856580065813329965276760958829833279173325820445_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_65150859689960379153452390046856580065813329965276760958829833279173325820445_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_139269760002593962277103983572781311574818290772949209875367924108915.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_13926976000259396227710398357278131157481829077294920987536792410891527211202_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_13926976000259396227710398357278131157481829077294920987536792410891527211202_th.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_49298374060739600516810214016614652331183842095265845538279805929192094036833.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_3764600018003584053488517212706847059602367383326516057995378491056395769357.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
           "order": 16,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_492983740607396005168102140166146523311838420952658455382798059291920.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_49298374060739600516810214016614652331183842095265845538279805929192094036833_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_49298374060739600516810214016614652331183842095265845538279805929192094036833_th.jpg"
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_376460001800358405348851721270684705960236738332651605799537849105639.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_3764600018003584053488517212706847059602367383326516057995378491056395769357_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_3764600018003584053488517212706847059602367383326516057995378491056395769357_thu.jpg"
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_70411273982357841456899346635468584191719236780596827958329559532037310771954.jpg",
+          "image": "https://static.tokkobroker.com/pictures/13559646_92676671817340717910526383575499407686748315532872473023933101170915517729894.jpg",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 18,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_704112739823578414568993466354685841917192367805968279583295595320373.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_70411273982357841456899346635468584191719236780596827958329559532037310771954_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_70411273982357841456899346635468584191719236780596827958329559532037310771954_th.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_2047803480923620319008616861044096248124154790998238398870161568437753475951.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 19,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_204780348092362031900861686104409624812415479099823839887016156843775.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_2047803480923620319008616861044096248124154790998238398870161568437753475951_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_2047803480923620319008616861044096248124154790998238398870161568437753475951_thu.jpg"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/13559646_67094654677181562360224286643355166276245838334315786090013530231964211080082.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 20,
-          "original": "https://static.tokkobroker.com/original_pictures/13559646_670946546771815623602242866433551662762458383343157860900135302319642.jpg",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_67094654677181562360224286643355166276245838334315786090013530231964211080082_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/13559646_67094654677181562360224286643355166276245838334315786090013530231964211080082_th.jpg"
+          "order": 17,
+          "original": "https://static.tokkobroker.com/original_pictures/13559646_926766718173407179105263835754994076867483155328724730239331011709155.jpg",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/13559646_92676671817340717910526383575499407686748315532872473023933101170915517729894_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/13559646_92676671817340717910526383575499407686748315532872473023933101170915517729894_th.jpg"
         }
       ],
       "portal_footer": "",
@@ -10020,7 +9990,7 @@
       "real_address": "HIDALGO 2 Departamento C",
       "reference_code": "BAP13559646",
       "rent_price_m2": null,
-      "rich_description": "                                <div><span style=\"font-weight: bold;\">Departamento sin muebles en renta en residencial estilo Resort con amenidades premium</span><div><br></div><div>Disfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo <span style=\"font-weight: bold;\">8 minutos del Centro Histórico de San Miguel de Allende.</span></div><div><br></div><div><span style=\"font-weight: bold;\">El departamento cuenta con:</span></div><div><span style=\"font-weight: bold;\">• 2 recámaras.  </span></div><div><span style=\"font-weight: bold;\">• 2 baños completos.  </span></div><div><span style=\"font-weight: bold;\">• Sala y comedor.  </span></div><div><span style=\"font-weight: bold;\">• Cocina integral.  </span></div><div><span style=\"font-weight: bold;\">• Área de lavandería.  </span></div><div><span style=\"font-weight: bold;\">• Terraza.  </span></div><div><span style=\"font-weight: bold;\">• 1 cajón de estacionamiento.</span></div><div><br></div><div>Como residente <span style=\"font-weight: bold;\">tendrás acceso a más de 20 amenidades</span>&nbsp;entre ellas <span style=\"font-weight: bold;\">albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad</span>, todo en un entorno administrado por Krystal Grand.</div><div><br></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\">I</span><span style=\"font-size: 14px;\">deal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline;\"><span style=\"font-size: 14px; font-weight: bold;\">Condiciones de arrendamiento:</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div>Contrato con póliza jurídica 50% Arrendador y 50%  Arrendatario <div>Mantenimiento incluido en la renta</div><div>Se requiere 1 mes de deposito en garantía</div><div><br></div></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><br></span></div></div><span style=\"font-size: 14px;\">                </span><br><br>            <br><br>            \r\n\r\n            ",
+      "rich_description": "                                                <div><span style=\"font-weight: bold;\">Departamento sin muebles en renta en residencial estilo Resort con amenidades premium</span><div><br></div><div>Disfruta de un estilo de vida tipo resort en un desarrollo privado ubicado a solo <span style=\"font-weight: bold;\">8 minutos del Centro Histórico de San Miguel de Allende.</span></div><div><br></div><div><span style=\"font-weight: bold;\">El departamento cuenta con:</span></div><div><span style=\"font-weight: bold;\">• 2 recámaras.  </span></div><div><span style=\"font-weight: bold;\">• 2 baños completos.  </span></div><div><span style=\"font-weight: bold;\">• Sala y comedor.  </span></div><div><span style=\"font-weight: bold;\">• Cocina integral.  </span></div><div><span style=\"font-weight: bold;\">• Área de lavandería.  </span></div><div><span style=\"font-weight: bold;\">• Terraza.  </span></div><div><span style=\"font-weight: bold;\">• 1 cajón de estacionamiento.</span></div><div><br></div><div>Como residente <span style=\"font-weight: bold;\">tendrás acceso a más de 20 amenidades</span>&nbsp;entre ellas <span style=\"font-weight: bold;\">albercas climatizadas, gimnasio, spa, canchas de pádel y tenis, áreas verdes, fogateros, restaurante, seguridad 24/7 y actividades para la comunidad</span>, todo en un entorno administrado por Krystal Grand.</div><div><br></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\">I</span><span style=\"font-size: 14px;\">deal para quienes buscan comodidad, seguridad y una excelente calidad de vida en San Miguel de Allende.</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline;\"><span style=\"font-size: 14px; font-weight: bold;\">Condiciones de arrendamiento:</span></span></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><span style=\"font-size: 14px;\"><br></span></span></div><div>Contrato con póliza jurídica 50% Arrendador y 50%  Arrendatario <div>Mantenimiento incluido en la renta</div><div>Se requiere 1 mes de deposito en garantía</div><div><br></div></div><div><span style=\"font-style: italic; text-decoration-line: underline; font-weight: bold;\"><br></span></div></div><span style=\"font-size: 14px;\">                </span><br><br>            <br><br>            <br><br>            \r\n\r\n            ",
       "roofed_surface": "0.00",
       "room_amount": 0,
       "sale_price_m2": null,
@@ -10031,24 +10001,99 @@
       "status": 2,
       "suite_amount": 2,
       "suites_with_closets": 0,
-      "surface": "0.00",
+      "surface": "86.00",
       "surface_measurement": "M2",
       "tags": [
+        {
+          "id": 1,
+          "name": "Agua Corriente",
+          "type": 1
+        },
+        {
+          "id": 3,
+          "name": "Gas Natural",
+          "type": 1
+        },
+        {
+          "id": 38,
+          "name": "Sala de juegos",
+          "type": 3
+        },
+        {
+          "id": 41,
+          "name": "SUM",
+          "type": 3
+        },
+        {
+          "id": 42,
+          "name": "Seguridad",
+          "type": 3
+        },
         {
           "id": 51,
           "name": "Pileta",
           "type": 3
         },
         {
+          "id": 180,
+          "name": "Estilo Moderno",
+          "type": 3
+        },
+        {
+          "id": 1300,
+          "name": "Restaurante",
+          "type": 3
+        },
+        {
+          "id": 1322,
+          "name": "Portones eléctricos",
+          "type": 3
+        },
+        {
+          "id": 1520,
+          "name": "Club House",
+          "type": 3
+        },
+        {
+          "id": 1524,
+          "name": "Seguridad 24hs",
+          "type": 3
+        },
+        {
+          "id": 1534,
+          "name": "Pileta climatizada",
+          "type": 3
+        },
+        {
           "id": 1555,
           "name": "Balcón terraza",
           "type": 2
+        },
+        {
+          "id": 1613,
+          "name": "Cancha de Tenis",
+          "type": 3
+        },
+        {
+          "id": 1635,
+          "name": "Recepción 24 Horas",
+          "type": 3
+        },
+        {
+          "id": 1767,
+          "name": "Salón para niños",
+          "type": 3
+        },
+        {
+          "id": 1788,
+          "name": "Amenities",
+          "type": 3
         }
       ],
       "toilet_amount": 0,
       "total_area": "0.00",
       "total_suites": 0,
-      "total_surface": "0.00",
+      "total_surface": "86.00",
       "transaction_requirements": "Contrato con póliza jurídica 50% Arrendador y 50%  Arrendatario \nMantenimiento incluido en la renta \nSe renta sin muebles\nSe requiere 1 mes de deposito en garantía ",
       "tv_rooms": 0,
       "type": {

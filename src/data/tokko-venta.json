@@ -1,7 +1,7 @@
 {
   "meta": {
     "count": 7,
-    "synced_at": "2026-12-28T13:54:45.179Z"
+    "synced_at": "2026-12-28T23:38:53.354Z"
   },
   "objects": [
     {
@@ -747,7 +747,7 @@
       "zonification": "Villa de los Frailes"
     },
     {
-      "address": "Relox al 100",
+      "address": "Residencial premium con amenidades estilo resort",
       "address_complement": "",
       "age": 0,
       "apartment_door": "",
@@ -789,15 +789,15 @@
       "credit_eligible": "No especificado",
       "custom1": "0.00",
       "custom_tags": [],
-      "deleted_at": "2026-09-23T03:40:14",
+      "deleted_at": "2026-12-28T19:08:44",
       "depth_measure": "0.00",
-      "description": "Descripción modelo recreo, planta baja.\n\n\n\n\nVive en La Serena Residencial: Estilo Colonial con Interiores Modernos en San Miguel de Allende\n\n\nDepartamento en Venta: $6,300,000 MXN\n\n\nDisfruta del equilibrio perfecto entre el encanto colonial y un diseño interior moderno en este exclusivo departamento en planta baja, ubicado en el prestigiado desarrollo La Serena Residencial. Cada detalle ha sido pensado para brindarte comodidad y estilo en el corazón de San Miguel de Allende.\n\n\n\n\nCaracterísticas Principales:\n\n\n •\tSala y Comedor: Espacios abiertos y modernos, ideales para convivir y relajarse.\n\n •\tCocina Integral: Equipada y con instalación para campana extractora, diseñada para quienes buscan funcionalidad y estilo.\n\n •\tÁrea de Lavado: Espacio independiente para tus tareas diarias.\n\n\n\n\nDistribución:\n\n\n •\tRecámara Principal: Con clóset amplio y baño privado.\n\n •\tSegunda Recámara: Con Baño completo privado \n\n• Tercera Recámara: Con Clóset y baño completo que comparte con visita.\n\n\n •\tRoof y Terraza Privados: Espacios únicos, perfectos para disfrutar de la tranquilidad.\n\n\nCon su arquitectura colonial y acabados interiores contemporáneos, este departamento en La Serena Residencial es una oportunidad para vivir con lujo y comodidad.\n\n\n\n\n ¡Agenda una visita y descubre tu nuevo hogar en San Miguel de Allende!\n\n",
+      "description": "                GUADIANA ROOF EN VENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE\n\nDescubre el equilibrio perfecto entre confort, diseño y exclusividad en Guadiana Roof, una residencia ubicada dentro de La Serena Residencial, uno de los desarrollos con mayor plusvalía y mejores amenidades de San Miguel de Allende.\nEste modelo ofrece amplios espacios, acabados de excelente calidad y un espectacular roof garden privado, ideal para disfrutar de reuniones, momentos de descanso y las inigualables vistas de la ciudad.\nLa propiedad cuenta con:- 3 recámaras.- 3 baños completos.- Sala y comedor con excelente iluminación natural.- Cocina integral.- Área de lavado.- Terraza.- Roof garden privado.- 2 cajones de estacionamiento.\nAdemás, tendrás acceso a más de 20 amenidades de primer nivel, entre las que destacan:- Albercas climatizadas.- Jacuzzis.- Restaurante y Sunset Bar.- Spa.- Gimnasio.- Canchas de tenis y pádel.- Salón de eventos.- Sala de juegos.- Anfiteatro.- Fogatero.- Áreas verdes y seguridad.\nSu ubicación privilegiada a 8 min del centro, permite disfrutar de la tranquilidad del entorno sin alejarse del Centro Histórico de San Miguel de Allende, convirtiéndolo en una excelente opción para vivir, vacacionar o invertir.\nPrecio de venta: $6,000,000 \nImportante: El precio es negociable. Se aceptan propuestas serias.\nPara más información o agendar una visita, contáctanos. Será un gusto ayudarte a conocer esta excelente oportunidad de inversión.\n\n\n\r\n\r\n            ",
       "development": null,
       "development_excel_extra_data": "[]",
       "dining_room": 1,
       "disposition": "Lateral",
       "down_payment": "0.00",
-      "expenses": 4500,
+      "expenses": 0,
       "extra_attributes": [
         {
           "is_expenditure": false,
@@ -806,7 +806,7 @@
           "value": ""
         }
       ],
-      "fake_address": "Relox al 100",
+      "fake_address": "Residencial premium con amenidades estilo resort",
       "files": [],
       "fire_insurance_cost": "0.00",
       "floor": "1",
@@ -844,7 +844,7 @@
             "work_email": "d.allendebienesraices@gmail.com"
           }
         ],
-        "transaction_requirements": ""
+        "transaction_requirements": "EN PAGO DE CONTADO SE PUEDE NEGOCIAR EL PRECIO"
       },
       "iptu": 0,
       "iptu_type": "No informado",
@@ -888,7 +888,7 @@
               "currency": "MXN",
               "is_promotional": false,
               "period": 0,
-              "price": 7600000
+              "price": 6000000
             }
           ]
         }
@@ -900,13 +900,13 @@
       "photos": [
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886.png",
+          "image": "https://static.tokkobroker.com/pictures/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947.png",
           "is_blueprint": false,
           "is_front_cover": true,
-          "order": 7,
-          "original": "https://static.tokkobroker.com/original_pictures/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886.png",
-          "social_media_url": "https://static.tokkobroker.com/sm_pics/123722268_og.jpg",
-          "thumb": "https://static.tokkobroker.com/thumbs/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886_thumb.png"
+          "order": 6,
+          "original": "https://static.tokkobroker.com/original_pictures/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947.png",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/123722261_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947_thumb.png"
         },
         {
           "description": null,
@@ -917,16 +917,6 @@
           "original": "https://static.tokkobroker.com/original_pictures/6530975_79842121113694380380725302008400726561234105221367078440471670507871649463331.png",
           "social_media_url": null,
           "thumb": "https://static.tokkobroker.com/thumbs/6530975_79842121113694380380725302008400726561234105221367078440471670507871649463331_thumb.png"
-        },
-        {
-          "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6530975_100121071494972480968083719500656553848141536963028173055562152545799828769885.jpg",
-          "is_blueprint": false,
-          "is_front_cover": false,
-          "order": 1,
-          "original": "https://static.tokkobroker.com/original_pictures/6530975_100121071494972480968083719500656553848141536963028173055562152545799828769885.jpg",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/6530975_100121071494972480968083719500656553848141536963028173055562152545799828769885_thumb.jpg"
         },
         {
           "description": null,
@@ -970,13 +960,13 @@
         },
         {
           "description": null,
-          "image": "https://static.tokkobroker.com/pictures/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947.png",
+          "image": "https://static.tokkobroker.com/pictures/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886.png",
           "is_blueprint": false,
           "is_front_cover": false,
-          "order": 6,
-          "original": "https://static.tokkobroker.com/original_pictures/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947.png",
-          "social_media_url": null,
-          "thumb": "https://static.tokkobroker.com/thumbs/6530975_42472348690388562568651554827923649339075103501648035642422549398190256597947_thumb.png"
+          "order": 7,
+          "original": "https://static.tokkobroker.com/original_pictures/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886.png",
+          "social_media_url": "https://static.tokkobroker.com/sm_pics/123722268_og.jpg",
+          "thumb": "https://static.tokkobroker.com/thumbs/6530975_81407642680578522136991699337786592790803198901560669527501729884883134852886_thumb.png"
         },
         {
           "description": null,
@@ -1385,12 +1375,12 @@
       "public_url": "https://ficha.info/p/eBzatdFyunBX9a",
       "publication_title": "Departamento en Venta con Roof en San Miguel de Allende con   21 Amenidades Premium Resort.",
       "quality_level": null,
-      "real_address": "venta de departamento con Roof de tres recámaras, En La Serena residencial",
+      "real_address": "VENTA departamento en REMATE con Roof de tres recámaras en residencial premium",
       "reference_code": "BAP6530975",
       "rent_price_m2": null,
-      "rich_description": "<p><b>Descripción modelo recreo, planta baja.</b></p>\n<br />\n<br />\n<br />\n<p>Vive en La Serena Residencial: Estilo Colonial con Interiores Modernos en San Miguel de Allende</p>\n<br />\n<p>Departamento en Venta: $6,300,000 MXN</p>\n<br />\n<p>Disfruta del equilibrio perfecto entre el encanto colonial y un diseño interior moderno en este exclusivo departamento en planta baja, ubicado en el prestigiado desarrollo La Serena Residencial. Cada detalle ha sido pensado para brindarte comodidad y estilo en el corazón de San Miguel de Allende.</p>\n<br />\n<br />\n<br />\n<p><b>Características Principales:</b></p>\n<br />\n<p> •\tSala y Comedor: Espacios abiertos y modernos, ideales para convivir y relajarse.</p>\n<p> •\tCocina Integral: Equipada y con instalación para campana extractora, diseñada para quienes buscan funcionalidad y estilo.</p>\n<p> •\tÁrea de Lavado: Espacio independiente para tus tareas diarias.</p>\n<br />\n<br />\n<br />\n<p><b>Distribución:</b></p>\n<br />\n<p> •\tRecámara Principal: Con clóset amplio y baño privado.</p>\n<p> •\tSegunda Recámara: Con Baño completo privado </p>\n<p>• Tercera Recámara: Con Clóset y baño completo que comparte con visita.</p>\n<br />\n<p> •\tRoof y Terraza Privados: Espacios únicos, perfectos para disfrutar de la tranquilidad.</p>\n<br />\n<p>Con su arquitectura colonial y acabados interiores contemporáneos, este departamento en La Serena Residencial es una oportunidad para vivir con lujo y comodidad.</p>\n<br />\n<br />\n<br />\n<p><b><i><u> ¡Agenda una visita y descubre tu nuevo hogar en San Miguel de Allende!</u></i></b></p>\n<br />",
-      "roofed_surface": "144.00",
-      "room_amount": 3,
+      "rich_description": "                <p><span style=\"font-weight: bold; font-size: 18px;\">GUADIANA ROOF EN VENTA | LA SERENA RESIDENCIAL | SAN MIGUEL DE ALLENDE</span></p><div><br></div><div>Descubre el equilibrio perfecto entre confort, diseño y exclusividad en <span style=\"font-weight: bold;\">Guadiana Roof</span>, una residencia ubicada dentro de <span style=\"font-weight: bold;\">La Serena Residencial</span>, uno de los desarrollos con mayor plusvalía y mejores amenidades de San Miguel de Allende.</div><div><br></div><div>Este modelo ofrece amplios espacios, acabados de excelente calidad y un espectacular roof garden privado, ideal para disfrutar de reuniones, momentos de descanso y las inigualables vistas de la ciudad.</div><div><br></div><div><span style=\"font-weight: bold;\">La propiedad cuenta con:</span></div><div><span style=\"font-weight: bold;\">- 3 recámaras.</span></div><div><span style=\"font-weight: bold;\">- 3 baños completos.</span></div><div><span style=\"font-weight: bold;\">- Sala y comedor con excelente iluminación natural.</span></div><div><span style=\"font-weight: bold;\">- Cocina integral.</span></div><div><span style=\"font-weight: bold;\">- Área de lavado.</span></div><div><span style=\"font-weight: bold;\">- Terraza.</span></div><div><span style=\"font-weight: bold;\">- Roof garden privado.</span></div><div><span style=\"font-weight: bold;\">- 2 cajones de estacionamiento.</span></div><div><br></div><div>Además, tendrás acceso a más de 20 amenidades de primer nivel, entre las que destacan:</div><div><span style=\"font-weight: bold;\">- Albercas climatizadas.</span></div><div><span style=\"font-weight: bold;\">- Jacuzzis.</span></div><div><span style=\"font-weight: bold;\">- Restaurante y Sunset Bar.</span></div><div><span style=\"font-weight: bold;\">- Spa.</span></div><div><span style=\"font-weight: bold;\">- Gimnasio.</span></div><div><span style=\"font-weight: bold;\">- Canchas de tenis y pádel.</span></div><div><span style=\"font-weight: bold;\">- Salón de eventos.</span></div><div><span style=\"font-weight: bold;\">- Sala de juegos.</span></div><div><span style=\"font-weight: bold;\">- Anfiteatro.</span></div><div><span style=\"font-weight: bold;\">- Fogatero.</span></div><div><span style=\"font-weight: bold;\">- Áreas verdes y seguridad.</span></div><div><br></div><div><span style=\"font-size: 18px;\">Su ubicación privilegiada a 8 min del centro, permite disfrutar de la tranquilidad del entorno sin alejarse del Centro Histórico de San Miguel de Allende, convirtiéndolo en una excelente opción para vivir, vacacionar o invertir.</span></div><div><span style=\"font-weight: bold;\"><br></span></div><div><span style=\"font-weight: bold; font-size: 18px;\">Precio de venta: $6,000,000&nbsp;</span></div><div><br></div><div><span style=\"font-weight: bold; font-size: 18px;\">Importante: El precio es negociable. Se aceptan propuestas serias.</span></div><div><br></div><div><span style=\"font-weight: bold;\">Para más información o agendar una visita, contáctanos. Será un gusto ayudarte a conocer esta excelente oportunidad de inversión.</span></div><div><br></div><br><br>\r\n\r\n            ",
+      "roofed_surface": "113.00",
+      "room_amount": 7,
       "sale_price_m2": null,
       "semiroofed_surface": "29.00",
       "seo_description": "",
@@ -1398,8 +1388,8 @@
       "situation": "Vacía ",
       "status": 2,
       "suite_amount": 3,
-      "suites_with_closets": 3,
-      "surface": "256.00",
+      "suites_with_closets": 0,
+      "surface": "257.00",
       "surface_measurement": "M2",
       "tags": [
         {
@@ -1498,6 +1488,11 @@
           "type": 3
         },
         {
+          "id": 931,
+          "name": "Potencial alto para alquilar",
+          "type": 9
+        },
+        {
           "id": 1524,
           "name": "Seguridad 24hs",
           "type": 3
@@ -1508,11 +1503,11 @@
           "type": 3
         }
       ],
-      "toilet_amount": 0,
+      "toilet_amount": 1,
       "total_area": "0.00",
       "total_suites": 0,
-      "total_surface": "256.00",
-      "transaction_requirements": "",
+      "total_surface": "257.00",
+      "transaction_requirements": "EN PAGO DE CONTADO SE PUEDE NEGOCIAR EL PRECIO",
       "tv_rooms": 0,
       "type": {
         "code": "AP",
@@ -1520,11 +1515,11 @@
         "name": "Departamento"
       },
       "uncovered_parking_lot": 2,
-      "unroofed_surface": "142.00",
+      "unroofed_surface": "113.00",
       "videos": [],
       "web_price": true,
       "zip_code": "37790",
-      "zonification": "Los Frailes"
+      "zonification": "RESIDENCIAL PREMIUM"
     },
     {
       "address": "Lotes Sustentables en San Miguel, con Agua de manantial, Luz Solar y Tranquilidad SOLD OUT/ VENDIDOS 100 %",
